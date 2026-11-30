@@ -3,7 +3,7 @@ Contributors: rpgmem
 Tags: email signature, signature generator, outlook, shortcode
 Requires at least: 6.8
 Tested up to: 7.1.3
-Stable tag: 1.5.1
+Stable tag: 1.5.2
 Requires PHP: 8.3
 License: AGPLv3 or later
 License URI: https://www.gnu.org/licenses/agpl-3.0.html
@@ -105,5 +105,5 @@ The full history of every release is in [CHANGELOG.md](https://github.com/rpgmem
 
 == Upgrade Notice ==
 
-= 1.5.1 =
-Maintenance release: no change to what the plugin shows or does. Development tooling security updates, a snapshot test of the signature markup, and Dependabot PRs kept off the production branch. Details in CHANGELOG.md.
+= 1.5.2 =
+The form inside Site PWA's app: it turns dark with the app, keeps a person's Light choice, and takes the app's accent and corners, as Free Form Certificate's screens do. Details in CHANGELOG.md.
