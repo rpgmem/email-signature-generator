@@ -177,7 +177,7 @@ Every string the browser shows travels in `Config::strings()`, so the JavaScript
 
 ## The standalone HTML
 
-`bin/build-standalone.php <version> <out-file> [locale] [logo-url]` writes one file with the stylesheet, html2canvas and the generator inlined, and the configuration from `Config::defaults()` translated into the locale (pt_BR by default). `bin/build-release-zip.sh` runs it from the tag's own files, so the release's `.html` and `.zip` come from the same commit.
+`bin/build-standalone.php <version> <out-file> [locale] [logo-url]` writes one file with the stylesheet, html2canvas-pro and the generator inlined, and the configuration from `Config::defaults()` translated into the locale (pt_BR by default). `bin/build-release-zip.sh` runs it from the tag's own files, so the release's `.html` and `.zip` come from the same commit.
 
 The signature links its logo by URL, because email clients drop embedded images. The standalone build points at the bundled logo **at the release tag** on `raw.githubusercontent.com`, which stays valid as long as the tag exists; the plugin points at its own copy.
 
