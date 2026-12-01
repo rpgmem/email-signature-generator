@@ -8,6 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - **The signature image is drawn by html2canvas-pro 2.6.6** (#159). html2canvas 1.4.1 has had no release since 2022; the maintained fork keeps its API, so the generator is unchanged. The bundle carries its licence beside it, and the standalone HTML inlines it.
+- **The settings screen follows Free Form Certificate's current layout** (#162). The menu is its own card and stays in view, the cards are flat with 8 px corners, and Save sits in a side column; no outer box and no width cap. Two icons take Free Form Certificate's names: `logo` and `dark-mode`.
 
 ## [1.5.2] (2026-11-30) — `fe120f3`
 

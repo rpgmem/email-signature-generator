@@ -245,7 +245,7 @@ body.wp-admin .esg-btn-icon {
 .esg-icon-download::before,
 .esg-icon-edit::before,
 .esg-icon-eraser::before,
-.esg-icon-image::before,
+.esg-icon-logo::before,
 .esg-icon-plus::before,
 .esg-icon-restore::before,
 .esg-icon-save::before,
@@ -286,7 +286,7 @@ body.wp-admin .esg-btn-icon {
 	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 4.5l5 5a1.5 1.5 0 0 1 0 2.1L12 19H8l-3.5-3.5a1.5 1.5 0 0 1 0-2.1l7.9-7.9a1.5 1.5 0 0 1 2.1 0z'/%3E%3Cpath d='M9 9.5l5.5 5.5M8 19h12'/%3E%3C/svg%3E");
 }
 
-.esg-icon-image::before {
+.esg-icon-logo::before {
 	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='9' cy='10' r='2'/%3E%3Cpath d='M21 16l-5-5-9 9'/%3E%3C/svg%3E");
 	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='9' cy='10' r='2'/%3E%3Cpath d='M21 16l-5-5-9 9'/%3E%3C/svg%3E");
 }
@@ -316,7 +316,7 @@ body.wp-admin .esg-btn-icon {
 	.esg-icon-download::before,
 	.esg-icon-edit::before,
 	.esg-icon-eraser::before,
-	.esg-icon-image::before,
+	.esg-icon-logo::before,
 	.esg-icon-plus::before,
 	.esg-icon-restore::before,
 	.esg-icon-save::before,
