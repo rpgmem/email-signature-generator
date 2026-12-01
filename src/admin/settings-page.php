@@ -705,9 +705,10 @@ final class SettingsPage {
 		echo '</div>';
 
 		echo '</div>';
-		// The side column stays when the documentation hides Save, so the
-		// panel keeps its width from tab to tab.
+		// The side column holds Save, or the documentation's quick navigation
+		// on that tab, as in Free Form Certificate.
 		echo '<aside class="esg-tabs__side">';
+		Documentation::contents( 'documentation' === $active );
 		echo '<div class="card esg-submit"' . ( 'documentation' === $active ? ' hidden' : '' ) . '>';
 		// The family's primary, not core's submit input: an <input> has no
 		// ::before to draw the icon on. Same name and id as core's.

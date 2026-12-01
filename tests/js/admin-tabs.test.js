@@ -46,4 +46,18 @@ describe( 'settings tabs', () => {
 		document.querySelector( '[data-esg-tab="nope"]' ).click();
 		expect( document.getElementById( 'esg-panel-general' ).classList.contains( 'is-active' ) ).toBe( true );
 	} );
+
+	it( 'shows the documentation navigation in the side column on that tab only, in place of Save', () => {
+		document.querySelector( '.esg-tabs ul' ).insertAdjacentHTML( 'beforeend', tab( 'documentation', false ) );
+		document.querySelector( '.esg-tabs > div' ).insertAdjacentHTML( 'beforeend', panel( 'documentation', false ) );
+		document.querySelector( 'form' ).insertAdjacentHTML( 'beforeend', '<div class="esg-settings"><div class="esg-submit"></div><nav class="esg-doc-contents" hidden></nav></div>' );
+		runScript( 'assets/js/admin-settings.js' );
+		const docs = document.querySelectorAll( '[data-esg-tab="documentation"]' );
+		docs[ docs.length - 1 ].click();
+		expect( document.querySelector( '.esg-doc-contents' ).hidden ).toBe( false );
+		expect( document.querySelector( '.esg-submit' ).hidden ).toBe( true );
+		document.querySelector( '[data-esg-tab="general"]' ).click();
+		expect( document.querySelector( '.esg-doc-contents' ).hidden ).toBe( true );
+		expect( document.querySelector( '.esg-submit' ).hidden ).toBe( false );
+	} );
 } );

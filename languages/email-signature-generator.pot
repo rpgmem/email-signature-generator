@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Email Signature Generator 1.4.0\n"
+"Project-Id-Version: Email Signature Generator 1.5.2\n"
 "Report-Msgid-Bugs-To: https://github.com/rpgmem/email-signature-generator/issues\n"
-"POT-Creation-Date: 2026-10-18 04:00+0000\n"
+"POT-Creation-Date: 2026-12-01 22:19+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 msgid "Email Signature Generator"
 msgstr ""
 
-#: bin/build-standalone.php:136 src/shortcode.php:82
+#: bin/build-standalone.php:136 src/shortcode.php:84
 msgid "The signature generator needs JavaScript."
 msgstr ""
 
@@ -138,11 +138,11 @@ msgid "A collapsed section with the steps for the email program the address's do
 msgstr ""
 
 #: src/admin/documentation.php:53 src/admin/documentation.php:74
-#: src/admin/settings-page.php:266
+#: src/admin/settings-page.php:268
 msgid "Install instructions"
 msgstr ""
 
-#: src/admin/documentation.php:57 src/admin/settings-page.php:840
+#: src/admin/documentation.php:57 src/admin/settings-page.php:847
 msgid "General"
 msgstr ""
 
@@ -150,7 +150,7 @@ msgstr ""
 msgid "Who sees the form, what it offers, and which addresses it accepts."
 msgstr ""
 
-#: src/admin/documentation.php:62 src/admin/settings-page.php:175
+#: src/admin/documentation.php:62 src/admin/settings-page.php:177
 msgid "Models offered"
 msgstr ""
 
@@ -158,7 +158,7 @@ msgstr ""
 msgid "The models every form on the site may offer. A shortcode's models=\"…\" can narrow this list, never widen it."
 msgstr ""
 
-#: src/admin/documentation.php:64 src/admin/settings-page.php:194
+#: src/admin/documentation.php:64 src/admin/settings-page.php:196
 msgid "Remember what was typed"
 msgstr ""
 
@@ -172,11 +172,11 @@ msgstr ""
 msgid "Everyone who can see the page, or logged-in users only; the others see a link to log in."
 msgstr ""
 
-#: src/admin/documentation.php:71 src/admin/settings-page.php:213
+#: src/admin/documentation.php:71 src/admin/settings-page.php:215
 msgid "Who can use the form"
 msgstr ""
 
-#: src/admin/documentation.php:72 src/admin/settings-page.php:290
+#: src/admin/documentation.php:72 src/admin/settings-page.php:292
 msgid "Google Analytics"
 msgstr ""
 
@@ -184,7 +184,7 @@ msgstr ""
 msgid "Off by default, and then nothing of Google's is loaded. Switched on with a measurement ID (G-XXXXXXXXXX), the pages that show the form load Google's tag and record when a signature is generated, copied or downloaded, with only the model and the image format."
 msgstr ""
 
-#: src/admin/documentation.php:73 src/admin/settings-page.php:234
+#: src/admin/documentation.php:73 src/admin/settings-page.php:236
 msgid "Allowed email domain"
 msgstr ""
 
@@ -196,8 +196,8 @@ msgstr ""
 msgid "Which instructions the form shows for each address domain: Outlook, Gmail or None. Built in: sme.prefeitura.sp.gov.br on Outlook and edu.sme.prefeitura.sp.gov.br on Gmail. A domain matches exactly, and one not listed gets no instructions. The standalone HTML uses the built-in list."
 msgstr ""
 
-#: src/admin/documentation.php:75 src/admin/settings-page.php:315
-#: src/admin/settings-page.php:325
+#: src/admin/documentation.php:75 src/admin/settings-page.php:317
+#: src/admin/settings-page.php:327
 msgid "Dark Mode"
 msgstr ""
 
@@ -209,7 +209,7 @@ msgstr ""
 msgid "The on/off switches and Dark Mode save as soon as they change. Everything else saves with \"Save Changes\"."
 msgstr ""
 
-#: src/admin/documentation.php:80 src/admin/settings-page.php:844
+#: src/admin/documentation.php:80 src/admin/settings-page.php:851
 msgid "Layout"
 msgstr ""
 
@@ -217,7 +217,7 @@ msgstr ""
 msgid "How the form sits on the page, and how the signature looks."
 msgstr ""
 
-#: src/admin/documentation.php:86 src/admin/settings-page.php:362
+#: src/admin/documentation.php:86 src/admin/settings-page.php:364
 msgid "Form width"
 msgstr ""
 
@@ -231,11 +231,11 @@ msgstr ""
 msgid "Chosen from the media library; \"Use the bundled logo\" goes back to the default. The signature links to the image, so it must stay in the library. A square image works best."
 msgstr ""
 
-#: src/admin/documentation.php:95 src/admin/settings-page.php:372
+#: src/admin/documentation.php:95 src/admin/settings-page.php:374
 msgid "Logo"
 msgstr ""
 
-#: src/admin/documentation.php:96 src/admin/settings-page.php:401
+#: src/admin/documentation.php:96 src/admin/settings-page.php:403
 msgid "Alternative text"
 msgstr ""
 
@@ -247,12 +247,12 @@ msgstr ""
 msgid "Keeps the signature slightly apart from the text above it. It adds to the height, never to the width."
 msgstr ""
 
-#: src/admin/documentation.php:97 src/admin/settings-page.php:422
+#: src/admin/documentation.php:97 src/admin/settings-page.php:424
 msgid "Space above the signature"
 msgstr ""
 
-#: src/admin/documentation.php:101 src/admin/settings-page.php:432
-#: src/admin/settings-page.php:848
+#: src/admin/documentation.php:101 src/admin/settings-page.php:434
+#: src/admin/settings-page.php:855
 msgid "Downloaded image"
 msgstr ""
 
@@ -264,7 +264,7 @@ msgstr ""
 msgid "Off leaves only Copy HTML."
 msgstr ""
 
-#: src/admin/documentation.php:106 src/admin/settings-page.php:437
+#: src/admin/documentation.php:106 src/admin/settings-page.php:439
 msgid "Offer the download"
 msgstr ""
 
@@ -272,7 +272,7 @@ msgstr ""
 msgid "A button with a note recommending Copy HTML after each download, the same inside a collapsed \"More options\", or a plain button."
 msgstr ""
 
-#: src/admin/documentation.php:107 src/admin/settings-page.php:449
+#: src/admin/documentation.php:107 src/admin/settings-page.php:451
 msgid "How to offer it"
 msgstr ""
 
@@ -288,12 +288,12 @@ msgstr ""
 msgid "1× is the signature's size in an email. 2× and 3× are sharper, but an email program may show them larger unless the image is resized."
 msgstr ""
 
-#: src/admin/documentation.php:109 src/admin/settings-page.php:482
+#: src/admin/documentation.php:109 src/admin/settings-page.php:484
 msgid "Resolution"
 msgstr ""
 
-#: src/admin/documentation.php:113 src/admin/settings-page.php:504
-#: src/admin/settings-page.php:852
+#: src/admin/documentation.php:113 src/admin/settings-page.php:506
+#: src/admin/settings-page.php:859
 msgid "Units"
 msgstr ""
 
@@ -310,7 +310,7 @@ msgid "The signature prints a unit as \"Name / ACRONYM\", or adds its acronym to
 msgstr ""
 
 #: src/admin/documentation.php:119 src/admin/documentation.php:136
-#: src/admin/settings-page.php:507 src/admin/settings-page.php:548
+#: src/admin/settings-page.php:509 src/admin/settings-page.php:550
 msgid "Default"
 msgstr ""
 
@@ -318,8 +318,8 @@ msgstr ""
 msgid "The unit the form starts on, in every model."
 msgstr ""
 
-#: src/admin/documentation.php:123 src/admin/settings-page.php:534
-#: src/admin/settings-page.php:856
+#: src/admin/documentation.php:123 src/admin/settings-page.php:536
+#: src/admin/settings-page.php:863
 msgid "Fields"
 msgstr ""
 
@@ -327,7 +327,7 @@ msgstr ""
 msgid "Per model and per field, what the form asks and how."
 msgstr ""
 
-#: src/admin/documentation.php:129 src/admin/settings-page.php:547
+#: src/admin/documentation.php:129 src/admin/settings-page.php:549
 msgid "Label in the form"
 msgstr ""
 
@@ -341,7 +341,7 @@ msgstr ""
 msgid "Pre-fills the field. The unit fields take their default from the Units tab."
 msgstr ""
 
-#: src/admin/documentation.php:137 src/admin/settings-page.php:549
+#: src/admin/documentation.php:137 src/admin/settings-page.php:551
 msgid "Required"
 msgstr ""
 
@@ -349,7 +349,7 @@ msgstr ""
 msgid "The form will not generate a signature without it. The name and the unit are always required."
 msgstr ""
 
-#: src/admin/documentation.php:138 src/admin/settings-page.php:550
+#: src/admin/documentation.php:138 src/admin/settings-page.php:552
 msgid "Locked"
 msgstr ""
 
@@ -357,7 +357,7 @@ msgstr ""
 msgid "Shows the default and cannot be changed, for a value every signature must share, such as the address of the building. The name and the email cannot be locked."
 msgstr ""
 
-#: src/admin/documentation.php:139 src/admin/settings-page.php:551
+#: src/admin/documentation.php:139 src/admin/settings-page.php:553
 msgid "Capitals"
 msgstr ""
 
@@ -365,8 +365,8 @@ msgstr ""
 msgid "Prints the field in capital letters, however it was typed. The email is always printed in lower case."
 msgstr ""
 
-#: src/admin/documentation.php:143 src/admin/settings-page.php:638
-#: src/admin/settings-page.php:860
+#: src/admin/documentation.php:143 src/admin/settings-page.php:640
+#: src/admin/settings-page.php:867
 msgid "Design"
 msgstr ""
 
@@ -374,7 +374,7 @@ msgstr ""
 msgid "The form's colours, corners and font, to match the site. The signature keeps its own look, since that is what email programs receive."
 msgstr ""
 
-#: src/admin/documentation.php:148 src/admin/settings-page.php:642
+#: src/admin/documentation.php:148 src/admin/settings-page.php:644
 msgid "Customise"
 msgstr ""
 
@@ -390,7 +390,7 @@ msgstr ""
 msgid "The accent of the buttons and links, the text on it, the field borders, the notes and the errors, in the light look; in dark mode the form keeps its own dark colours. A pair hard to read (below 4.5:1, as WCAG asks) is saved with a warning naming it."
 msgstr ""
 
-#: src/admin/documentation.php:151 src/admin/settings-page.php:669
+#: src/admin/documentation.php:151 src/admin/settings-page.php:671
 msgid "Rounded corners"
 msgstr ""
 
@@ -400,7 +400,7 @@ msgstr ""
 msgid "Of the fields, the buttons and the lists, from 0 (square) to %2$d px; %1$d px by default."
 msgstr ""
 
-#: src/admin/documentation.php:159 src/admin/settings-page.php:681
+#: src/admin/documentation.php:159 src/admin/settings-page.php:683
 msgid "Font"
 msgstr ""
 
@@ -476,38 +476,50 @@ msgstr ""
 msgid "View details"
 msgstr ""
 
-#: src/admin/documentation.php:198
+#: src/admin/documentation.php:195
 msgid "Quick Navigation"
 msgstr ""
 
-#: src/admin/documentation.php:199
+#: src/admin/documentation.php:196
 msgid "Search documentation"
 msgstr ""
 
-#: src/admin/documentation.php:199
+#: src/admin/documentation.php:196
 msgid "Search documentation…"
 msgstr ""
 
-#: src/admin/documentation.php:203
+#: src/admin/documentation.php:200
 msgid "No topic matches this search."
 msgstr ""
 
 #. translators: %s: settings tab name.
-#: src/admin/documentation.php:225
+#: src/admin/documentation.php:230
 #, php-format
 msgid "Open the %s tab"
 msgstr ""
 
+#: src/admin/documentation.php:256
+msgid "Complete Plugin Documentation"
+msgstr ""
+
+#: src/admin/documentation.php:257
+msgid "This plugin builds a consistent HTML email signature for your organisation, in the visitor's browser, and copies it to the email program or downloads it as an image."
+msgstr ""
+
 #. translators: %s: plugin author's name, linked to the author's page.
-#: src/admin/documentation.php:254
+#: src/admin/documentation.php:261
 #, php-format
 msgid "Developed by %s."
 msgstr ""
 
 #. translators: %s: link to the plugin's source repository.
-#: src/admin/documentation.php:260
+#: src/admin/documentation.php:267
 #, php-format
 msgid "Source code and issue tracker: %s"
+msgstr ""
+
+#: src/admin/documentation.php:271
+msgid "Free software under the AGPLv3 or later, made in Brazil: free of charge forever, with no paid edition, locked feature or subscription."
 msgstr ""
 
 #: src/admin/settings-page.php:63 src/admin/settings-page.php:64
@@ -547,378 +559,378 @@ msgstr ""
 msgid "These settings apply to every form on the site."
 msgstr ""
 
-#: src/admin/settings-page.php:148
+#: src/admin/settings-page.php:150
 msgid "Form"
 msgstr ""
 
-#: src/admin/settings-page.php:153
+#: src/admin/settings-page.php:155
 msgid "Copy"
 msgstr ""
 
-#: src/admin/settings-page.php:161
+#: src/admin/settings-page.php:163
 msgid "Shortcode"
 msgstr ""
 
 #. translators: 1: an example shortcode, 2: the model ids, separated by commas.
-#: src/admin/settings-page.php:167
+#: src/admin/settings-page.php:169
 #, php-format
 msgid "Paste it into any page or post. To offer only some models, in the order given, list them: %1$s. Model ids: %2$s."
 msgstr ""
 
-#: src/admin/settings-page.php:189
+#: src/admin/settings-page.php:191
 msgid "With one model, the form does not ask which. With none ticked, every model is offered."
 msgstr ""
 
-#: src/admin/settings-page.php:201
+#: src/admin/settings-page.php:203
 msgid "Each browser keeps what its user typed, to fill the form the next time"
 msgstr ""
 
 #. translators: %d: minutes.
-#: src/admin/settings-page.php:208
+#: src/admin/settings-page.php:210
 #, php-format
 msgid "Kept only in that browser, never sent to the site, and forgotten %d minutes after the signature was last generated; the form also offers a link to forget it at once."
 msgstr ""
 
-#: src/admin/settings-page.php:215
+#: src/admin/settings-page.php:217
 msgid "Everyone who can see the page"
 msgstr ""
 
-#: src/admin/settings-page.php:216
+#: src/admin/settings-page.php:218
 msgid "Logged-in users only"
 msgstr ""
 
-#: src/admin/settings-page.php:229 src/config.php:254
+#: src/admin/settings-page.php:231 src/config.php:254
 msgid "Email"
 msgstr ""
 
-#: src/admin/settings-page.php:241
+#: src/admin/settings-page.php:243
 msgid "Accept only addresses at the domains below"
 msgstr ""
 
-#: src/admin/settings-page.php:245
+#: src/admin/settings-page.php:247
 msgid "Off, the form accepts any valid address outside the refused domains."
 msgstr ""
 
-#: src/admin/settings-page.php:249
+#: src/admin/settings-page.php:251
 msgid "Domains"
 msgstr ""
 
-#: src/admin/settings-page.php:252
+#: src/admin/settings-page.php:254
 msgid "One per line. The form shows the domain beside the field, so a person types only the part before the \"@\"; with more than one, they pick it from a list, and the first is preselected. With none, any address is accepted."
 msgstr ""
 
-#: src/admin/settings-page.php:257
+#: src/admin/settings-page.php:259
 msgid "Refused domains"
 msgstr ""
 
-#: src/admin/settings-page.php:260
+#: src/admin/settings-page.php:262
 msgid "While any address is accepted, addresses at these domains are refused: placeholders and throwaway inboxes people type to get past the field. One per line; a subdomain of one is refused too."
 msgstr ""
 
-#: src/admin/settings-page.php:267
+#: src/admin/settings-page.php:269
 msgid "Below the form, a collapsed section explains how to add the signature in the email program an address's domain uses. Each domain matches exactly, so a subdomain needs its own row. \"None\" shows no instructions for that domain; a domain not listed gets none either. With every row removed, the built-in domains come back."
 msgstr ""
 
-#: src/admin/settings-page.php:269 src/admin/settings-page.php:793
+#: src/admin/settings-page.php:271 src/admin/settings-page.php:800
 msgid "Domain"
 msgstr ""
 
-#: src/admin/settings-page.php:270 src/admin/settings-page.php:795
+#: src/admin/settings-page.php:272 src/admin/settings-page.php:802
 msgid "Instructions"
 msgstr ""
 
-#: src/admin/settings-page.php:282
+#: src/admin/settings-page.php:284
 msgid "Add a domain"
 msgstr ""
 
-#: src/admin/settings-page.php:294
+#: src/admin/settings-page.php:296
 msgid "Tracking"
 msgstr ""
 
-#: src/admin/settings-page.php:301
+#: src/admin/settings-page.php:303
 msgid "Load Google Analytics on the pages that show the form"
 msgstr ""
 
-#: src/admin/settings-page.php:305
+#: src/admin/settings-page.php:307
 msgid "Off, nothing of Google's reaches the page. On, the page loads Google's tag with the ID below and records when a signature is generated, copied or downloaded, with only the model (and the image format): never a name, an address or anything typed. Google then receives each visit, so say so in the site's privacy policy. Leave it off if the site already loads Google Analytics on every page."
 msgstr ""
 
-#: src/admin/settings-page.php:308
+#: src/admin/settings-page.php:310
 msgid "Measurement ID"
 msgstr ""
 
-#: src/admin/settings-page.php:311
+#: src/admin/settings-page.php:313
 msgid "From Google Analytics: Admin, Data streams, the site's stream. Only the ID, not the code snippet. Without an ID nothing is loaded, even switched on."
 msgstr ""
 
-#: src/admin/settings-page.php:330
+#: src/admin/settings-page.php:332
 msgid "Off"
 msgstr ""
 
-#: src/admin/settings-page.php:331
+#: src/admin/settings-page.php:333
 msgid "On (always dark)"
 msgstr ""
 
-#: src/admin/settings-page.php:332
+#: src/admin/settings-page.php:334
 msgid "Auto (follow OS)"
 msgstr ""
 
-#: src/admin/settings-page.php:341
+#: src/admin/settings-page.php:343
 msgid "Controlled by Free Form Certificate"
 msgstr ""
 
 #. translators: %s: Free Form Certificate's Dark Mode, e.g. "Auto (follow OS)".
-#: src/admin/settings-page.php:345
+#: src/admin/settings-page.php:347
 #, php-format
 msgid "Its Dark Mode applies here: %s. The value above applies again if Free Form Certificate is deactivated."
 msgstr ""
 
-#: src/admin/settings-page.php:351
+#: src/admin/settings-page.php:353
 msgid "Applies to this settings screen and to the form on the site. \"Auto\" follows your operating system preference."
 msgstr ""
 
-#: src/admin/settings-page.php:358
+#: src/admin/settings-page.php:360
 msgid "Form on the page"
 msgstr ""
 
 #. translators: %d: default width, in pixels.
-#: src/admin/settings-page.php:368
+#: src/admin/settings-page.php:370
 #, php-format
 msgid "The widest the form gets on the page; on a narrower screen it shrinks to fit. Default: %d px."
 msgstr ""
 
-#: src/admin/settings-page.php:376
+#: src/admin/settings-page.php:378
 msgid "Choose from the media library"
 msgstr ""
 
-#: src/admin/settings-page.php:383
+#: src/admin/settings-page.php:385
 msgid "Use the bundled logo"
 msgstr ""
 
-#: src/admin/settings-page.php:391
+#: src/admin/settings-page.php:393
 msgid "Image"
 msgstr ""
 
-#: src/admin/settings-page.php:397
+#: src/admin/settings-page.php:399
 msgid "The signature links to this image, so it must stay in the media library. A square image works best."
 msgstr ""
 
-#: src/admin/settings-page.php:406
+#: src/admin/settings-page.php:408
 msgid "What the logo shows, in words: screen readers read it, and email programs that block images show it instead. Leave it empty to use the bundled logo's text, or the alternative text the chosen image has in the media library."
 msgstr ""
 
-#: src/admin/settings-page.php:410
+#: src/admin/settings-page.php:412
 msgid "Width"
 msgstr ""
 
-#: src/admin/settings-page.php:418
+#: src/admin/settings-page.php:420
 msgid "Spacing"
 msgstr ""
 
-#: src/admin/settings-page.php:426
+#: src/admin/settings-page.php:428
 msgid "Keeps the signature slightly apart from the text above it, in the copied HTML and in the image. It adds to the height, never to the width."
 msgstr ""
 
-#: src/admin/settings-page.php:433
+#: src/admin/settings-page.php:435
 msgid "Copying the HTML is the recommended way to use a signature: the text stays sharp at any size. The image is for email programs that do not accept an HTML signature."
 msgstr ""
 
-#: src/admin/settings-page.php:444
+#: src/admin/settings-page.php:446
 msgid "Show the \"Download image\" button on the form"
 msgstr ""
 
-#: src/admin/settings-page.php:448
+#: src/admin/settings-page.php:450
 msgid "Turn it off to offer only Copy HTML. The options below apply while it is on."
 msgstr ""
 
-#: src/admin/settings-page.php:451
+#: src/admin/settings-page.php:453
 msgid "A button, and a note recommending Copy HTML after each download (recommended)"
 msgstr ""
 
-#: src/admin/settings-page.php:452
+#: src/admin/settings-page.php:454
 msgid "Inside a collapsed \"More options\", with the same note"
 msgstr ""
 
-#: src/admin/settings-page.php:453
+#: src/admin/settings-page.php:455
 msgid "A button, with no note"
 msgstr ""
 
-#: src/admin/settings-page.php:464
+#: src/admin/settings-page.php:466
 msgid "Format"
 msgstr ""
 
-#: src/admin/settings-page.php:467
+#: src/admin/settings-page.php:469
 msgid "PNG (recommended)"
 msgstr ""
 
-#: src/admin/settings-page.php:468
+#: src/admin/settings-page.php:470
 msgid "JPG"
 msgstr ""
 
-#: src/admin/settings-page.php:472
+#: src/admin/settings-page.php:474
 msgid "PNG keeps small letters clean. JPG makes a smaller file but leaves compression noise around the text."
 msgstr ""
 
-#: src/admin/settings-page.php:475
+#: src/admin/settings-page.php:477
 msgid "JPG quality"
 msgstr ""
 
-#: src/admin/settings-page.php:480
+#: src/admin/settings-page.php:482
 msgid "Only for JPG. Higher keeps the text sharper and makes the file larger."
 msgstr ""
 
 #. translators: 1: pixel density, such as 2; 2: image width in pixels.
-#: src/admin/settings-page.php:492
+#: src/admin/settings-page.php:494
 #, php-format
 msgid "%1$d× (%2$d px wide)"
 msgstr ""
 
-#: src/admin/settings-page.php:499
+#: src/admin/settings-page.php:501
 msgid "1× is the size of the signature in an email. 2× and 3× are sharper, but an email client may show them larger unless the image is resized."
 msgstr ""
 
-#: src/admin/settings-page.php:505
+#: src/admin/settings-page.php:507
 msgid "The units people choose from in the signature form. The signature prints a unit as \"Name / ACRONYM\", or adds its acronym to the department or the school. The acronym identifies the unit: capitals and digits, up to 12, each used once."
 msgstr ""
 
-#: src/admin/settings-page.php:508 src/admin/settings-page.php:752
+#: src/admin/settings-page.php:510 src/admin/settings-page.php:759
 #: src/config.php:356
 msgid "Name"
 msgstr ""
 
-#: src/admin/settings-page.php:509 src/admin/settings-page.php:755
+#: src/admin/settings-page.php:511 src/admin/settings-page.php:762
 msgid "Acronym"
 msgstr ""
 
-#: src/admin/settings-page.php:523
+#: src/admin/settings-page.php:525
 msgid "Add a unit"
 msgstr ""
 
-#: src/admin/settings-page.php:535
+#: src/admin/settings-page.php:537
 msgid "A default pre-fills the field. A locked field shows its default and cannot be changed, for a value every signature must share, such as the address of the building. The name and the email cannot be locked. Capitals prints the field in capital letters, however it was typed. The label is what the form calls the field; leave it empty for the one shown."
 msgstr ""
 
-#: src/admin/settings-page.php:546
+#: src/admin/settings-page.php:548
 msgid "Field"
 msgstr ""
 
 #. translators: %s: a field's generic name.
-#: src/admin/settings-page.php:565
+#: src/admin/settings-page.php:567
 #, php-format
 msgid "Label of %s in the form"
 msgstr ""
 
-#: src/admin/settings-page.php:579
+#: src/admin/settings-page.php:581
 msgid "Set on the Units tab"
 msgstr ""
 
 #. translators: %s: field label.
-#: src/admin/settings-page.php:596
+#: src/admin/settings-page.php:598
 #, php-format
 msgid "%s is required"
 msgstr ""
 
 #. translators: %s: field label.
-#: src/admin/settings-page.php:611
+#: src/admin/settings-page.php:613
 #, php-format
 msgid "%s is locked"
 msgstr ""
 
 #. translators: %s: field label.
-#: src/admin/settings-page.php:625
+#: src/admin/settings-page.php:627
 #, php-format
 msgid "%s in capital letters"
 msgstr ""
 
-#: src/admin/settings-page.php:649
+#: src/admin/settings-page.php:651
 msgid "Use the colours, corners and font below"
 msgstr ""
 
-#: src/admin/settings-page.php:653
+#: src/admin/settings-page.php:655
 msgid "Off, the form keeps its own look, and the values below go back to their defaults: switching it off clears the customisation. Only the form changes: the signature keeps its own look, since that is what email programs receive. The standalone HTML always keeps the form's own look."
 msgstr ""
 
 #. translators: %s: the default colour, #rrggbb.
-#: src/admin/settings-page.php:662
+#: src/admin/settings-page.php:664
 #, php-format
 msgid "Default: %s"
 msgstr ""
 
 #. translators: %d: the default radius, in pixels.
-#: src/admin/settings-page.php:674
+#: src/admin/settings-page.php:676
 #, php-format
 msgid "Of the fields, the buttons and the lists; 0 makes them square. Default: %d px."
 msgstr ""
 
-#: src/admin/settings-page.php:684
+#: src/admin/settings-page.php:686
 msgid "The site theme's"
 msgstr ""
 
-#: src/admin/settings-page.php:685
+#: src/admin/settings-page.php:687
 msgid "The plugin's (the system font)"
 msgstr ""
 
-#: src/admin/settings-page.php:686
+#: src/admin/settings-page.php:688
 msgid "Arial"
 msgstr ""
 
-#: src/admin/settings-page.php:697
+#: src/admin/settings-page.php:699
 msgid "Colours whose text would be hard to read are saved anyway, with a warning naming them."
 msgstr ""
 
-#: src/admin/settings-page.php:711
+#: src/admin/settings-page.php:717
 msgid "Save Changes"
 msgstr ""
 
-#: src/admin/settings-page.php:737 src/admin/settings-page.php:773
+#: src/admin/settings-page.php:744 src/admin/settings-page.php:780
 msgid "Remove"
 msgstr ""
 
-#: src/admin/settings-page.php:741
+#: src/admin/settings-page.php:748
 msgid "Remove this unit"
 msgstr ""
 
-#: src/admin/settings-page.php:748
+#: src/admin/settings-page.php:755
 msgid "Default unit of the form"
 msgstr ""
 
-#: src/admin/settings-page.php:777
+#: src/admin/settings-page.php:784
 msgid "Remove this domain"
 msgstr ""
 
-#: src/admin/settings-page.php:781
+#: src/admin/settings-page.php:788
 msgid "None"
 msgstr ""
 
-#: src/admin/settings-page.php:782
+#: src/admin/settings-page.php:789
 msgid "Outlook"
 msgstr ""
 
-#: src/admin/settings-page.php:783
+#: src/admin/settings-page.php:790
 msgid "Gmail"
 msgstr ""
 
-#: src/admin/settings-page.php:824
+#: src/admin/settings-page.php:831
 msgid "Accent (buttons and links)"
 msgstr ""
 
-#: src/admin/settings-page.php:825
+#: src/admin/settings-page.php:832
 msgid "Text on the accent"
 msgstr ""
 
-#: src/admin/settings-page.php:826
+#: src/admin/settings-page.php:833
 msgid "Field borders"
 msgstr ""
 
-#: src/admin/settings-page.php:827
+#: src/admin/settings-page.php:834
 msgid "Notes and hints"
 msgstr ""
 
-#: src/admin/settings-page.php:828
+#: src/admin/settings-page.php:835
 msgid "Errors"
 msgstr ""
 
-#: src/admin/settings-page.php:864
+#: src/admin/settings-page.php:871
 msgid "Documentation"
 msgstr ""
 
@@ -1218,11 +1230,11 @@ msgstr ""
 msgid "errors on white"
 msgstr ""
 
-#: src/shortcode.php:64
+#: src/shortcode.php:66
 msgid "Log in to create your email signature."
 msgstr ""
 
-#: src/shortcode.php:66
+#: src/shortcode.php:68
 msgid "Log in"
 msgstr ""
 
