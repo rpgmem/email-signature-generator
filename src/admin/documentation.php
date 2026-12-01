@@ -184,23 +184,28 @@ final class Documentation {
 	}
 
 	/**
-	 * Print the contents list and the cards.
+	 * Print the side column's quick navigation, as in Free Form Certificate's
+	 * documentation: one row per topic with its icon, and a search box that
+	 * filters both the rows and the cards (assets/js/admin-settings.js). The
+	 * settings page prints it in the side column, shown on this tab only.
+	 *
+	 * @param bool $shown Whether the documentation tab opens first.
+	 */
+	public static function contents( bool $shown ): void {
+		printf( '<nav class="card esg-doc-contents" aria-label="%1$s"%3$s><h2>%2$s<span>%1$s</span></h2>', esc_attr__( 'Quick Navigation', 'email-signature-generator' ), Icons::svg( 'search' ), $shown ? '' : ' hidden' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup from the icon registry.
+		printf( '<p class="esg-doc-search"><input type="search" id="esg-doc-search" placeholder="%1$s" aria-label="%2$s" /></p><ul>', esc_attr__( 'Search documentation…', 'email-signature-generator' ), esc_attr__( 'Search documentation', 'email-signature-generator' ) );
+		foreach ( self::topics() as $id => $topic ) {
+			printf( '<li><a href="#esg-doc-%1$s">%2$s%3$s</a></li>', esc_attr( $id ), Icons::svg( $topic['icon'] ), esc_html( $topic['title'] ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup from the icon registry.
+		}
+		printf( '</ul><p class="esg-doc-search-empty" hidden>%s</p></nav>', esc_html__( 'No topic matches this search.', 'email-signature-generator' ) );
+	}
+
+	/**
+	 * Print the opening card and the topic cards.
 	 */
 	public static function render(): void {
 		$topics = self::topics();
-
-		// On a wide screen the contents is a sticky column beside the topics;
-		// on a narrow one it stays above them (assets/css/admin-settings.css).
-		echo '<div class="esg-doc-layout">';
-		// Quick navigation, as in Free Form Certificate's documentation: one
-		// row per topic with its icon, and a search box that filters both the
-		// rows and the cards (assets/js/admin-settings.js).
-		printf( '<nav class="card esg-doc-contents" aria-label="%1$s"><h2>%2$s<span>%1$s</span></h2>', esc_attr__( 'Quick Navigation', 'email-signature-generator' ), Icons::svg( 'search' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup from the icon registry.
-		printf( '<p class="esg-doc-search"><input type="search" id="esg-doc-search" placeholder="%1$s" aria-label="%2$s" /></p><ul>', esc_attr__( 'Search documentation…', 'email-signature-generator' ), esc_attr__( 'Search documentation', 'email-signature-generator' ) );
-		foreach ( $topics as $id => $topic ) {
-			printf( '<li><a href="#esg-doc-%1$s">%2$s%3$s</a></li>', esc_attr( $id ), Icons::svg( $topic['icon'], 16 ), esc_html( $topic['title'] ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup from the icon registry.
-		}
-		printf( '</ul><p class="esg-doc-search-empty" hidden>%s</p></nav>', esc_html__( 'No topic matches this search.', 'email-signature-generator' ) );
+		self::intro();
 
 		echo '<div class="esg-doc-topics">';
 		foreach ( $topics as $id => $topic ) {
@@ -230,16 +235,14 @@ final class Documentation {
 			}
 			echo '</div>';
 		}
-		echo '</div></div>';
-
-		self::credits();
+		echo '</div>';
 	}
 
 	/**
 	 * The author and the repository, read from the plugin header: the lines
 	 * WordPress shows on the Plugins screen, so the two cannot disagree.
 	 */
-	private static function credits(): void {
+	private static function intro(): void {
 		$meta = get_file_data(
 			Plugin::file(),
 			array(
@@ -248,7 +251,11 @@ final class Documentation {
 				'plugin_uri' => 'Plugin URI',
 			)
 		);
-		echo '<p class="esg-doc-credits">';
+		// The opening card, as Free Form Certificate's documentation opens:
+		// what the plugin does, who made it, where its code lives, its licence.
+		printf( '<div class="card esg-doc-intro"><h2>%1$s<span>%2$s</span></h2>', Icons::svg( 'book' ), esc_html__( 'Complete Plugin Documentation', 'email-signature-generator' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup from the icon registry.
+		echo '<p>' . esc_html__( 'This plugin builds a consistent HTML email signature for your organisation, in the visitor\'s browser, and copies it to the email program or downloads it as an image.', 'email-signature-generator' ) . '</p>';
+		echo '<p>';
 		printf(
 			/* translators: %s: plugin author's name, linked to the author's page. */
 			esc_html__( 'Developed by %s.', 'email-signature-generator' ),
@@ -261,5 +268,7 @@ final class Documentation {
 			'<a href="' . esc_url( $meta['plugin_uri'] ) . '" target="_blank" rel="noopener noreferrer">' . esc_html( (string) preg_replace( '#^https?://#', '', $meta['plugin_uri'] ) ) . '</a>'
 		);
 		echo '</p>';
+		echo '<p class="esg-doc-credits">' . esc_html__( 'Free software under the AGPLv3 or later, made in Brazil: free of charge forever, with no paid edition, locked feature or subscription.', 'email-signature-generator' ) . '</p>';
+		echo '</div>';
 	}
 }

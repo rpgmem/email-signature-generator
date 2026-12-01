@@ -101,28 +101,38 @@ final class DocumentationTest extends TestCase {
 		ob_start();
 		Documentation::render();
 		$html = (string) ob_get_clean();
+		ob_start();
+		Documentation::contents( true );
+		$nav = (string) ob_get_clean();
 
-		preg_match_all( '/<a href="#(esg-doc-[a-z]+)">/', $html, $links );
+		preg_match_all( '/<a href="#(esg-doc-[a-z]+)">/', $nav, $links );
 		preg_match_all( '/<h2 id="(esg-doc-[a-z]+)">/', $html, $cards );
 		self::assertCount( count( Documentation::topics() ), $cards[1] );
 		self::assertSame( $cards[1], $links[1] );
-		self::assertStringContainsString( '<input type="search" id="esg-doc-search"', $html );
+		self::assertStringContainsString( '<input type="search" id="esg-doc-search"', $nav );
 		self::assertStringContainsString( 'data-esg-goto="fields"', $html );
 		self::assertStringContainsString( 'Open the Fields tab', $html );
 	}
 
 	/**
-	 * The contents and the topics sit in one layout element, the two columns
-	 * on a wide screen; the credits follow it, outside the sticky column.
+	 * As in Free Form Certificate: the topics open with a card that says what
+	 * the plugin is, who made it, where its code lives and its licence, and
+	 * the quick navigation is a card of the side column, hidden off the tab.
 	 */
-	public function test_the_contents_and_the_topics_share_one_layout(): void {
+	public function test_the_topics_open_with_the_plugin_card_and_the_navigation_sits_apart(): void {
 		ob_start();
 		Documentation::render();
 		$html = (string) ob_get_clean();
 
-		self::assertStringStartsWith( '<div class="esg-doc-layout"><nav class="card esg-doc-contents" aria-label="Quick Navigation">', $html );
-		self::assertMatchesRegularExpression( '#</ul><p class="esg-doc-search-empty" hidden>No topic matches this search\.</p></nav><div class="esg-doc-topics"><div class="card esg-doc">#', $html );
-		self::assertMatchesRegularExpression( '#</div></div></div><p class="esg-doc-credits">.*</p>$#s', $html );
+		self::assertStringStartsWith( '<div class="card esg-doc-intro"><h2>', $html );
+		self::assertStringContainsString( 'Complete Plugin Documentation', $html );
+		self::assertStringContainsString( 'AGPLv3 or later', $html );
+		self::assertStringNotContainsString( 'esg-doc-contents', $html );
+		self::assertLessThan( strpos( $html, '<div class="esg-doc-topics">' ), strpos( $html, 'esg-doc-credits' ) );
+
+		ob_start();
+		Documentation::contents( false );
+		self::assertStringStartsWith( '<nav class="card esg-doc-contents" aria-label="Quick Navigation" hidden>', (string) ob_get_clean() );
 	}
 
 	/**

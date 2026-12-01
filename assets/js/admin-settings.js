@@ -238,6 +238,11 @@
 			if ( submit ) {
 				submit.hidden = 'documentation' === id;
 			}
+			// The side column shows the documentation's navigation instead.
+			var contents = document.querySelector( '.esg-settings .esg-doc-contents' );
+			if ( contents ) {
+				contents.hidden = 'documentation' !== id;
+			}
 			var url = new window.URL( window.location.href );
 			url.searchParams.set( 'tab', id );
 			if ( window.history && window.history.replaceState ) {
