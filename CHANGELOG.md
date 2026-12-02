@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.5.3] (2026-12-02)
+
 ### Changed
 
 - **The signature image is drawn by html2canvas-pro 2.6.6** (#159). html2canvas 1.4.1 has had no release since 2022; the maintained fork keeps its API, so the generator is unchanged. The bundle carries its licence beside it, and the standalone HTML inlines it.
