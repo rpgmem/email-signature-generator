@@ -205,11 +205,11 @@ final class SettingsTest extends WP_UnitTestCase {
 		$_GET['tab'] = 'documentation';
 		$html        = $this->renderScreen();
 		self::assertStringContainsString( 'class="esg-tabs__panel is-active" id="esg-panel-documentation"', $html );
-		self::assertStringContainsString( '<div class="esg-submit" hidden>', $html );
+		self::assertStringContainsString( '<div class="card esg-submit" hidden>', $html );
 		self::assertStringContainsString( 'id="esg-doc-overview"', $html );
 
 		unset( $_GET['tab'] );
-		self::assertStringContainsString( '<div class="esg-submit">', $this->renderScreen(), 'The other tabs keep Save Changes.' );
+		self::assertStringContainsString( '<div class="card esg-submit">', $this->renderScreen(), 'The other tabs keep Save Changes.' );
 	}
 
 	private function renderScreen(): string {

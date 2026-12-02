@@ -32,11 +32,13 @@ final class Shortcode {
 	public const HTML2CANVAS_HANDLE = 'email-signature-generator-html2canvas';
 
 	/**
-	 * The vendored html2canvas release. The file name carries it, so bumping
-	 * the constant without renaming the file 404s instead of serving the old
-	 * bundle under a new cache key.
+	 * The vendored html2canvas-pro release, the maintained fork of
+	 * html2canvas (#159). The file name carries it, so bumping the constant
+	 * without renaming the file 404s instead of serving the old bundle under
+	 * a new cache key. The handle keeps the `html2canvas` name because it
+	 * names the API the generator calls, which the fork keeps.
 	 */
-	public const HTML2CANVAS_VERSION = '1.4.1';
+	public const HTML2CANVAS_PRO_VERSION = '2.6.6';
 
 	/**
 	 * Hook the shortcode.
@@ -140,9 +142,9 @@ final class Shortcode {
 		Theme::enqueue( true );
 		wp_enqueue_script(
 			self::HTML2CANVAS_HANDLE,
-			Plugin::url() . 'assets/vendor/html2canvas-' . self::HTML2CANVAS_VERSION . '.min.js',
+			Plugin::url() . 'assets/vendor/html2canvas-pro-' . self::HTML2CANVAS_PRO_VERSION . '.min.js',
 			array(),
-			self::HTML2CANVAS_VERSION,
+			self::HTML2CANVAS_PRO_VERSION,
 			array( 'in_footer' => true )
 		);
 		wp_enqueue_script(

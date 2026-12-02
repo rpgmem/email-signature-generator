@@ -139,9 +139,11 @@ final class SettingsPage {
 		settings_fields( self::GROUP );
 
 		$active = self::activeTab();
+		// Free Form Certificate's settings layout: the menu card, then the
+		// open panel beside a side column that holds Save.
 		echo '<div class="esg-tabs">';
 		self::nav( $active );
-		echo '<div class="esg-tabs__panels">';
+		echo '<div class="esg-tabs__body"><div class="esg-tabs__panels">';
 
 		// General.
 		self::openPanel( 'general', $active );
@@ -312,7 +314,7 @@ final class SettingsPage {
 		);
 		echo '</tbody></table></div>';
 
-		self::openCard( __( 'Dark Mode', 'email-signature-generator' ), 'theme' );
+		self::openCard( __( 'Dark Mode', 'email-signature-generator' ), 'dark-mode' );
 		echo '<table class="form-table" role="presentation"><tbody>';
 		// While Free Form Certificate is active its Dark Mode decides (#106):
 		// the field stays visible with the value stored here, which applies
@@ -369,12 +371,12 @@ final class SettingsPage {
 		);
 		echo '</tbody></table></div>';
 
-		self::openCard( __( 'Logo', 'email-signature-generator' ), 'image' );
+		self::openCard( __( 'Logo', 'email-signature-generator' ), 'logo' );
 		echo '<table class="form-table" role="presentation"><tbody>';
 		$choose = Button::html(
 			array(
 				'label' => __( 'Choose from the media library', 'email-signature-generator' ),
-				'icon'  => 'image',
+				'icon'  => 'logo',
 				'class' => 'esg-logo-choose',
 			)
 		);
@@ -702,8 +704,12 @@ final class SettingsPage {
 		Documentation::render();
 		echo '</div>';
 
-		echo '</div></div>';
-		echo '<div class="esg-submit"' . ( 'documentation' === $active ? ' hidden' : '' ) . '>';
+		echo '</div>';
+		// The side column holds Save, or the documentation's quick navigation
+		// on that tab, as in Free Form Certificate.
+		echo '<aside class="esg-tabs__side">';
+		Documentation::contents( 'documentation' === $active );
+		echo '<div class="card esg-submit"' . ( 'documentation' === $active ? ' hidden' : '' ) . '>';
 		// The family's primary, not core's submit input: an <input> has no
 		// ::before to draw the icon on. Same name and id as core's.
 		$save = Button::html(
@@ -718,6 +724,7 @@ final class SettingsPage {
 		);
 		echo '<p class="submit">' . $save . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Button::html() escapes every value.
 		echo '</div>';
+		echo '</aside></div></div>';
 		echo '</form></div>';
 	}
 
