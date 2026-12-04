@@ -477,11 +477,16 @@
 	overflow-x: auto;
 }
 
-.esg-settings .esg-fields-table {
-	min-width: 640px;
-}
-
-.esg-settings .esg-fields-table td {
+/*
+ * No minimum width of its own: on a laptop screen the card is about 480px
+ * wide, and a fixed 640px hid the three switch columns behind a scroll.
+ * Tighter side padding than WordPress's 10px lets all six columns fit; the
+ * scroll above stays for a narrower screen.
+ */
+.esg-settings .esg-fields-table td,
+.esg-settings .esg-fields-table th {
+	padding-right: 6px;
+	padding-left: 6px;
 	vertical-align: middle;
 }
 
@@ -492,7 +497,7 @@
 .esg-settings .esg-fields-table input[type="text"],
 .esg-settings .esg-fields-table select {
 	width: 100%;
-	min-width: 6em;
+	min-width: 5.5em;
 	max-width: 100%;
 }
 
