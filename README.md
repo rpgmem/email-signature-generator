@@ -70,6 +70,8 @@ The settings, one tab at a time:
 | ![Downloaded image](docs/screenshots/5-download.png) **Downloaded image** | ![Units](docs/screenshots/6-units.png) **Units** |
 | ![Fields](docs/screenshots/7-fields.png) **Fields** | ![Documentation](docs/screenshots/8-documentation.png) **Documentation** |
 
+Every screenshot comes from a throwaway WordPress and invented details. `.github/scripts/screenshots/` holds the two scripts that rebuild them: `seed.php` and `capture.mjs`.
+
 ## Documentation and contributing
 
 - [CHANGELOG.md](CHANGELOG.md): what changed in each release.

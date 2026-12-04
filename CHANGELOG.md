@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **The screenshots can be rebuilt from the repository** (#173). `.github/scripts/screenshots/seed.php` prepares a throwaway WordPress and `capture.mjs` types invented details into the form and takes every screenshot the README and "View details" show.
+
+### Fixed
+
+- **The settings tables fit their card on a laptop screen** (#175). Install instructions no longer run past the card's edge, a unit's name keeps a readable width, and the Fields tables show their three switches without scrolling.
+
 ## [1.5.3] (2026-12-02) — `60cebb2`
 
 ### Changed
