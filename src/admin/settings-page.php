@@ -267,7 +267,7 @@ final class SettingsPage {
 		// the domain of the address typed (#107).
 		self::openCard( __( 'Install instructions', 'email-signature-generator' ), 'book' );
 		echo '<p class="description">' . esc_html__( 'Below the form, a collapsed section explains how to add the signature in the email program an address\'s domain uses. Each domain matches exactly, so a subdomain needs its own row. "None" shows no instructions for that domain; a domain not listed gets none either. With every row removed, the built-in domains come back.', 'email-signature-generator' ) . '</p>';
-		echo '<table class="widefat striped esg-mail-clients-table"><thead><tr>';
+		echo '<div class="esg-table-scroll"><table class="widefat striped esg-mail-clients-table"><thead><tr>';
 		echo '<th scope="col">' . esc_html__( 'Domain', 'email-signature-generator' ) . '</th>';
 		echo '<th scope="col" class="esg-mail-clients-client">' . esc_html__( 'Instructions', 'email-signature-generator' ) . '</th>';
 		echo '<td class="esg-mail-clients-remove"></td>';
@@ -275,7 +275,7 @@ final class SettingsPage {
 		foreach ( Settings::mailClientRows( $settings ) as $i => $row ) {
 			self::mailClientRow( $name, (string) $i, $row['domain'], $row['client'] );
 		}
-		echo '</tbody></table>';
+		echo '</tbody></table></div>';
 		echo '<template class="esg-mail-clients-template">';
 		self::mailClientRow( $name, '__i__', '', 'none' );
 		echo '</template>';
@@ -505,7 +505,7 @@ final class SettingsPage {
 		self::openPanel( 'regions', $active );
 		self::openCard( __( 'Units', 'email-signature-generator' ), 'building' );
 		echo '<p class="description">' . esc_html__( 'The units people choose from in the signature form. The signature prints a unit as "Name / ACRONYM", or adds its acronym to the department or the school. The acronym identifies the unit: capitals and digits, up to 12, each used once.', 'email-signature-generator' ) . '</p>';
-		echo '<table class="widefat striped esg-regions-table"><thead><tr>';
+		echo '<div class="esg-table-scroll"><table class="widefat striped esg-regions-table"><thead><tr>';
 		echo '<th scope="col" class="esg-regions-default">' . esc_html__( 'Default', 'email-signature-generator' ) . '</th>';
 		echo '<th scope="col">' . esc_html__( 'Name', 'email-signature-generator' ) . '</th>';
 		echo '<th scope="col" class="esg-regions-acronym">' . esc_html__( 'Acronym', 'email-signature-generator' ) . '</th>';
@@ -514,7 +514,7 @@ final class SettingsPage {
 		foreach ( array_values( $regions ) as $i => $region ) {
 			self::regionRow( $name, (string) $i, $region['name'], $region['acronym'], $unit === $region['acronym'] );
 		}
-		echo '</tbody></table>';
+		echo '</tbody></table></div>';
 		// The row the "Add" button copies; a template is inert, so its
 		// required inputs never block the form.
 		echo '<template class="esg-regions-template">';

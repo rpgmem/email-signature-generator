@@ -621,7 +621,7 @@
 }
 
 .esg-settings .esg-regions-acronym {
-	width: 180px;
+	width: 1%;
 }
 
 /* The default-unit radio: a narrow centred column. */
@@ -633,9 +633,20 @@
 /* Wide enough for the longest acronym, 12 characters. */
 .esg-settings .esg-regions-table .esg-acronym {
 	box-sizing: border-box;
-	width: 100%;
-	max-width: 160px;
+	width: 9em;
 	text-transform: uppercase;
+}
+
+/*
+ * The text column takes what the others leave, never less than a readable
+ * width: a percentage width alone lets an auto-layout table squeeze it to a
+ * couple of characters in a narrow card.
+ */
+.esg-settings .esg-regions-table .large-text,
+.esg-settings .esg-mail-clients-table input[type="text"] {
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 8em;
 }
 
 /* Install instructions: domain, client, remove. */
@@ -649,7 +660,7 @@
 }
 
 .esg-settings .esg-mail-clients-client {
-	width: 180px;
+	width: 1%;
 }
 
 .esg-settings .esg-regions-remove,

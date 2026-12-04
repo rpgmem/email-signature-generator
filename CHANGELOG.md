@@ -9,6 +9,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **The screenshots can be rebuilt from the repository** (#173). `.github/scripts/screenshots/seed.php` prepares a throwaway WordPress and `capture.mjs` types invented details into the form and takes every screenshot the README and "View details" show.
 
+### Fixed
+
+- **The Install instructions and Units tables fit their card** (#175). The domain no longer pushes the table past the card's edge, the unit's name keeps a readable width, and a table that still cannot fit scrolls inside its card.
+
 ## [1.5.3] (2026-12-02) — `60cebb2`
 
 ### Changed
