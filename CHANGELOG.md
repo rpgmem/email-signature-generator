@@ -5,7 +5,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-## [1.5.3] (2026-12-02)
+## [1.5.4] (2026-12-07)
+
+### Changed
+
+- **The screenshots can be rebuilt from the repository** (#173). `.github/scripts/screenshots/seed.php` prepares a throwaway WordPress and `capture.mjs` types invented details into the form and takes every screenshot the README and "View details" show.
+
+### Fixed
+
+- **The settings tables fit their card on a laptop screen** (#175). Install instructions no longer run past the card's edge, a unit's name keeps a readable width, and the Fields tables show their three switches without scrolling.
+
+### Security
+
+- **`glob` is forced to `^14.0.6` under `clean-css-cli`** (#177). Its latest release still pulls glob 7.2.3, which carries a Dependabot alert; an override scoped to it resolves 14.0.8. A dev/CI dependency only: nothing changes in the zip.
+
+## [1.5.3] (2026-12-02) — `60cebb2`
 
 ### Changed
 
