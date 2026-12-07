@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.5.4] (2026-12-07)
+
 ### Changed
 
 - **The screenshots can be rebuilt from the repository** (#173). `.github/scripts/screenshots/seed.php` prepares a throwaway WordPress and `capture.mjs` types invented details into the form and takes every screenshot the README and "View details" show.

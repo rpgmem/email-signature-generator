@@ -3,7 +3,7 @@ Contributors: rpgmem
 Tags: email signature, signature generator, outlook, shortcode
 Requires at least: 6.8
 Tested up to: 7.1.5
-Stable tag: 1.5.3
+Stable tag: 1.5.4
 Requires PHP: 8.3
 License: AGPLv3 or later
 License URI: https://www.gnu.org/licenses/agpl-3.0.html
@@ -105,5 +105,5 @@ The full history of every release is in [CHANGELOG.md](https://github.com/rpgmem
 
 == Upgrade Notice ==
 
-= 1.5.3 =
-The signature image is drawn by html2canvas-pro 2.6.6, the maintained fork, and the settings screen follows Free Form Certificate's current layout and measures. Nothing changes in the signature's markup. Details in CHANGELOG.md.
+= 1.5.4 =
+The settings tables fit their card on a laptop screen, and the screenshots are rebuilt from the repository. Nothing changes in the signature or the standalone page. Details in CHANGELOG.md.
