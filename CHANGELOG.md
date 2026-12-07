@@ -13,6 +13,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **The settings tables fit their card on a laptop screen** (#175). Install instructions no longer run past the card's edge, a unit's name keeps a readable width, and the Fields tables show their three switches without scrolling.
 
+### Security
+
+- **`glob` is forced to `^14.0.6` under `clean-css-cli`** (#177). Its latest release still pulls glob 7.2.3, which carries a Dependabot alert; an override scoped to it resolves 14.0.8. A dev/CI dependency only: nothing changes in the zip.
+
 ## [1.5.3] (2026-12-02) — `60cebb2`
 
 ### Changed
