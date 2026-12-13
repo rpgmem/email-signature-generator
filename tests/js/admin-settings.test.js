@@ -98,6 +98,30 @@ describe( 'an autosave that fails', () => {
 		expect( badge.hidden ).toBe( true );
 	} );
 
+	it( 'keeps the badge of a save still running when an earlier one would have hidden it', async () => {
+		vi.useFakeTimers( { toFake: [ 'setTimeout', 'clearTimeout' ] } );
+		document.body.innerHTML = `<p>${ toggle( 'offer_download' ) }</p>`;
+		let answer;
+		window.fetch = vi.fn()
+			.mockImplementationOnce( () => Promise.resolve( { json: () => Promise.resolve( { success: true, data: { value: true } } ) } ) )
+			.mockImplementationOnce( () => new Promise( ( resolve ) => {
+				answer = resolve;
+			} ) );
+		runScript( 'assets/js/admin-settings.js' );
+		const box = document.querySelector( 'input' );
+		change( box );
+		await vi.advanceTimersByTimeAsync( 1000 );
+		change( box );
+		await vi.advanceTimersByTimeAsync( 1000 );
+
+		const badge = document.querySelector( '.esg-autosave-badge' );
+		expect( badge.hidden ).toBe( false );
+		expect( badge.textContent ).toBe( 'Saving' );
+		answer( { json: () => Promise.resolve( { success: true, data: { value: false } } ) } );
+		await vi.advanceTimersByTimeAsync( 0 );
+		expect( badge.textContent ).toBe( 'Saved' );
+	} );
+
 	it( 'tells the other scripts what was saved', async () => {
 		document.body.innerHTML = `<p>${ toggle( 'offer_download' ) }</p>`;
 		window.fetch = vi.fn( () => Promise.resolve( { json: () => Promise.resolve( { success: true, data: { value: true } } ) } ) );
