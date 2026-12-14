@@ -20,7 +20,7 @@ use PHPUnit\Framework\TestCase;
  *
  * @covers \EmailSignatureGenerator\Admin\Documentation
  */
-final class DocumentationTest extends TestCase {
+final class DocumentationCoverageTest extends TestCase {
 
 	/**
 	 * Plugin::$file before the test, put back after it.
