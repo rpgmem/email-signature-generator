@@ -145,6 +145,7 @@ These run in CI on every PR and on pushes to `main` and `develop`:
 Guards that read the code rather than test it:
 - `ReadmeUpgradeNoticeTest`: the Upgrade Notice holds one entry, for the Stable tag, at most 300 characters, pointing at `CHANGELOG.md`, and the updater's own parser returns it.
 - `SuppressionTest`: every `phpcs:ignore` or `phpcs:disable` names a sniff and gives a reason after `--`; a `@phpstan-ignore` names an identifier with a reason, and the `-line` forms are refused.
+- `DistributionRootTest`: the root entries that survive `.distignore` are exactly the listed ones, and `bin/build-release-zip.sh` stages the zip outside the checkout; a new root file is either listed or excluded.
 - **The stylesheet guards**, Free Form Certificate's under this plugin's prefix and with its test names. They read `assets/css` through one parser, `tests/Support/CssSelectors.php`, a copy of Free Form Certificate's, so no two of them disagree about what a rule is; the sheets and the order they load in are `tests/Support/CssPalette.php`, where a new sheet is listed.
   - `CssNamespaceAnchorTest`: every selector names something of the plugin's (`esg-` or `esg_` starting a class, an id or an attribute value), because the form is a guest in the theme's page and the settings in WordPress's. `:root` is allowed only while it declares nothing but `--esg-*` properties.
   - `CssTokenReferenceTest`: a colour literal lives only in a custom property's value, and every `var(--esg-*)` without a fallback is declared by the sheet or one it loads after.
