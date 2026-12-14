@@ -19,7 +19,7 @@ use PHPUnit\Framework\TestCase;
  * @covers \EmailSignatureGenerator\Button
  * @covers \EmailSignatureGenerator\Icons
  */
-final class ButtonsTest extends TestCase {
+final class ButtonTest extends TestCase {
 
 	protected function setUp(): void {
 		parent::setUp();
@@ -103,7 +103,7 @@ final class ButtonsTest extends TestCase {
 			$css   = (string) file_get_contents( $path );
 			$block = substr( $css, $begin, (int) strpos( $css, Icons::CSS_END ) + strlen( Icons::CSS_END ) - $begin );
 		}
-		self::assertSame( Icons::stylesheet(), $block, 'Regenerate with ESG_UPDATE_ICON_CSS=1 vendor/bin/phpunit --filter ButtonsTest.' );
+		self::assertSame( Icons::stylesheet(), $block, 'Regenerate with ESG_UPDATE_ICON_CSS=1 vendor/bin/phpunit --filter ButtonTest.' );
 
 		foreach ( Icons::CLASSES as $name ) {
 			self::assertTrue( Icons::isClass( $name ), "{$name} is in CLASSES but not in the registry." );

@@ -18,7 +18,7 @@ use EmailSignatureGenerator\Settings;
  * The Documentation tab: a contents list and one card per topic, read from
  * one ordered registry, so the list and the cards cannot disagree. A topic
  * that explains a settings tab names it in `tab`, which is how the guard in
- * tests/Unit/DocumentationTest.php knows every tab is documented.
+ * tests/Unit/DocumentationCoverageTest.php knows every tab is documented.
  */
 final class Documentation {
 
