@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
  *
  * @coversNothing
  */
-final class FormStyleTest extends TestCase {
+final class TypographyTokensTest extends TestCase {
 
 	/**
 	 * Free Form Certificate's values for the steps the form uses, in pixels.

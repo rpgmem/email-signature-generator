@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **The stylesheets are held to Free Form Certificate's rules** (#193). Every selector carries the plugin's prefix, every colour is a token the dark theme redefines and every painted pair reads at 4.5:1; the screenshot viewer, the settings switch and the PNG's ground lost their fixed colours. What stays inline is listed with its reason.
+
 ## [1.5.4] (2026-12-07) — `9da28c7`
 
 ### Changed
