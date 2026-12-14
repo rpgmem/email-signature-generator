@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
  *
  * @coversNothing
  */
-final class VendoredAssetsTest extends TestCase {
+final class VendoredBundleInventoryTest extends TestCase {
 
 	public function test_the_vendor_directory_holds_exactly_the_known_bundles(): void {
 		$files = array_values( array_diff( (array) scandir( __DIR__ . '/../../assets/vendor' ), array( '.', '..' ) ) );
