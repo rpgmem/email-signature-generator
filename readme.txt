@@ -3,7 +3,7 @@ Contributors: rpgmem
 Tags: email signature, signature generator, outlook, shortcode
 Requires at least: 6.8
 Tested up to: 7.2
-Stable tag: 1.5.4
+Stable tag: 1.5.5
 Requires PHP: 8.3
 License: AGPLv3 or later
 License URI: https://www.gnu.org/licenses/agpl-3.0.html
@@ -105,5 +105,5 @@ The full history of every release is in [CHANGELOG.md](https://github.com/rpgmem
 
 == Upgrade Notice ==
 
-= 1.5.4 =
-The settings tables fit their card on a laptop screen, and the screenshots are rebuilt from the repository. Nothing changes in the signature or the standalone page. Details in CHANGELOG.md.
+= 1.5.5 =
+Maintenance: the release zip carries only the plugin, and the stylesheets are held to the same guards as Free Form Certificate's. Nothing changes in the signature or the standalone page. Details in CHANGELOG.md.
