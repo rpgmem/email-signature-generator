@@ -28,7 +28,9 @@
 
 /* The PNG's ground: a signature is drawn on white in every mail client. */
 .esg-stage {
-	background: #ffffff;
+	--esg-stage-bg: #ffffff;
+
+	background: var(--esg-stage-bg);
 }
 
 .esg-generator {
