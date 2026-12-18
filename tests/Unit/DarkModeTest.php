@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace ESG\Tests\Unit;
 
 use Brain\Monkey;
+use Brain\Monkey\Filters;
 use Brain\Monkey\Functions;
 use EmailSignatureGenerator\Admin\Autosave;
 use EmailSignatureGenerator\Settings;
@@ -74,7 +75,6 @@ final class DarkModeTest extends TestCase {
 	 * save that posts no Dark Mode is the default, as before (#106).
 	 */
 	public function test_without_ffc_the_local_setting_decides(): void {
-		self::assertFalse( defined( 'FFC_VERSION' ), 'Another test leaked FFC_VERSION into this process.' );
 		self::stubOptions( array( 'dark_mode' => 'on' ), array( 'dark_mode' => 'auto' ) );
 
 		self::assertFalse( Theme::followsFfc() );
@@ -86,12 +86,9 @@ final class DarkModeTest extends TestCase {
 	/**
 	 * With Free Form Certificate active, its Dark Mode decides; an unknown
 	 * or missing value is its own default, "off".
-	 *
-	 * @runInSeparateProcess
-	 * @preserveGlobalState disabled
 	 */
 	public function test_with_ffc_its_setting_decides(): void {
-		define( 'FFC_VERSION', '9.9.9' );
+		Filters\expectApplied( 'email_signature_generator_ffc_active' )->andReturn( true );
 		self::assertTrue( Theme::followsFfc() );
 
 		foreach ( array( 'off', 'on', 'auto' ) as $mode ) {
@@ -115,12 +112,9 @@ final class DarkModeTest extends TestCase {
 	 * With Free Form Certificate active, the local field is disabled and
 	 * posts nothing: saving keeps the stored value instead of resetting it,
 	 * and the autosave refuses to change it.
-	 *
-	 * @runInSeparateProcess
-	 * @preserveGlobalState disabled
 	 */
 	public function test_with_ffc_a_save_keeps_the_local_value(): void {
-		define( 'FFC_VERSION', '9.9.9' );
+		Filters\expectApplied( 'email_signature_generator_ffc_active' )->andReturn( true );
 		self::stubOptions( array( 'dark_mode' => 'on' ), array( 'dark_mode' => 'off' ) );
 
 		self::assertSame( 'on', Settings::save( array( 'analytics' => '1' ) )['dark_mode'] );
