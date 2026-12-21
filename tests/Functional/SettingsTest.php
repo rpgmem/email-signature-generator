@@ -24,6 +24,9 @@ final class SettingsTest extends WP_UnitTestCase {
 	protected function setUp(): void {
 		parent::setUp();
 		SettingsPage::registerSetting();
+		// Free Form Certificate's presence is a filter here, so no test depends on the process.
+		remove_all_filters( 'email_signature_generator_ffc_active' );
+		add_filter( 'email_signature_generator_ffc_active', '__return_false' );
 		// Enqueues from earlier tests outlive them.
 		wp_dequeue_script( Shortcode::SCRIPT_HANDLE );
 	}
@@ -183,9 +186,13 @@ final class SettingsTest extends WP_UnitTestCase {
 		self::assertStringContainsString( '<button type="submit" class="esg-btn esg-btn-primary esg-icon-save" id="submit" name="submit">Save Changes</button>', $html );
 		self::assertStringNotContainsString( 'class="button', $html );
 
-		self::assertFalse( defined( 'FFC_VERSION' ) );
 		self::assertStringContainsString( 'name="' . Settings::OPTION . '[dark_mode]" data-esg-autosave="dark_mode">', $html );
 		self::assertStringNotContainsString( 'Controlled by Free Form Certificate', $html );
+
+		add_filter( 'email_signature_generator_ffc_active', '__return_true', 20 );
+		$html = $this->renderScreen();
+		self::assertStringContainsString( 'Controlled by Free Form Certificate', $html );
+		self::assertStringNotContainsString( 'data-esg-autosave="dark_mode"', $html );
 	}
 
 	public function test_the_tab_parameter_chooses_the_first_panel(): void {

@@ -5,7 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-## [1.5.5] (2026-12-15)
+## [1.6.0] (2026-12-21)
+
+### Changed
+
+- **Free Form Certificate's presence can be answered by a filter** (#200). `email_signature_generator_ffc_active` decides whether Free Form Certificate sets the Dark Mode, and follows whether that plugin is loaded; the tests check both cases in one process, so none runs in a process of its own.
+- **html2canvas-pro updated to 2.6.8** (#203). The PNG export renders gradient colour stops and list counters as the browser does; eslint and jsdom move to their latest release.
+
+## [1.5.5] (2026-12-15) — `367570e`
 
 ### Changed
 

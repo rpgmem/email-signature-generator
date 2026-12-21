@@ -38,7 +38,7 @@ final class Shortcode {
 	 * a new cache key. The handle keeps the `html2canvas` name because it
 	 * names the API the generator calls, which the fork keeps.
 	 */
-	public const HTML2CANVAS_PRO_VERSION = '2.6.6';
+	public const HTML2CANVAS_PRO_VERSION = '2.6.8';
 
 	/**
 	 * Hook the shortcode.

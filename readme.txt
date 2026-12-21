@@ -3,7 +3,7 @@ Contributors: rpgmem
 Tags: email signature, signature generator, outlook, shortcode
 Requires at least: 6.8
 Tested up to: 7.2
-Stable tag: 1.5.5
+Stable tag: 1.6.0
 Requires PHP: 8.3
 License: AGPLv3 or later
 License URI: https://www.gnu.org/licenses/agpl-3.0.html
@@ -105,5 +105,5 @@ The full history of every release is in [CHANGELOG.md](https://github.com/rpgmem
 
 == Upgrade Notice ==
 
-= 1.5.5 =
-Maintenance: the release zip carries only the plugin, and the stylesheets are held to the same guards as Free Form Certificate's. Nothing changes in the signature or the standalone page. Details in CHANGELOG.md.
+= 1.6.0 =
+A new filter, email_signature_generator_ffc_active, decides whether Free Form Certificate sets the Dark Mode. The PNG export also renders gradients and list counters as the browser does. Nothing changes in the signature or the standalone page. Details in CHANGELOG.md.

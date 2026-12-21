@@ -73,10 +73,11 @@ final class Theme {
 	/**
 	 * Whether Free Form Certificate is active, so its Dark Mode decides.
 	 * Its main file defines `FFC_VERSION` as it loads, before any hook this
-	 * plugin reads the theme on.
+	 * plugin reads the theme on; `email_signature_generator_ffc_active` may
+	 * answer otherwise.
 	 */
 	public static function followsFfc(): bool {
-		return defined( 'FFC_VERSION' );
+		return (bool) apply_filters( 'email_signature_generator_ffc_active', defined( 'FFC_VERSION' ) );
 	}
 
 	/**
